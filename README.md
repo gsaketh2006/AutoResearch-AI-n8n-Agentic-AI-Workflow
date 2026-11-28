@@ -165,5 +165,7 @@ Issues and pull requests are welcome. Suggested contributions include improving 
 - [Hugging Face Hub API](https://huggingface.co/docs/hub/api)
 
 ---
+<img width="1543" height="768" alt="image" src="https://github.com/user-attachments/assets/976bdcde-18e3-44a2-9e38-f2bb227171a3" />
+
 
 Built as a practical exploration of agentic AI for machine learning research automation.
